@@ -9,10 +9,12 @@ I'm a Technical Lead at Avalara in Pune, with 10 years in software. I build soft
 - **Document export, Oracle Aconex (2019 to 2021):** designed and built it so customers could export their own documents instead of asking the Aconex team.
 - **Vehicle diagnostics, KPIT (2016 to 2019):** helped take a cloud-based tester from workflow diagrams to deployment on AWS. Star Performer Award.
 
-## Personal project
+## Personal projects
 **[Priora](https://github.com/zoom2ShobhitJoshi/priora)** is a priority board. Say a task aloud and AI turns it into a card with a title, priority and reminder. Built with Next.js, TypeScript, Prisma, Postgres and Gemini.
 
-I build it with AI coding tools and review the changes myself.
+**Expense Book** is an expense register that keeps the proof with each expense. AI can read a bill, and you check every field before saving. It exports each month as a PDF, a spreadsheet and the original bills. Built with Next.js, TypeScript, Prisma, Postgres and Gemini. The code is private.
+
+I build both with AI coding tools and review the changes myself.
 
 ## Tools
 Java, Spring Boot, microservices, TypeScript, React, PostgreSQL, AWS, Docker
